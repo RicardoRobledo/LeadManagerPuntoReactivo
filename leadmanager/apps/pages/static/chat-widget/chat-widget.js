@@ -50,7 +50,7 @@
     // localhost y 127.0.0.1 son para probarlo en desarrollo con
     // /widget-demo/; ningún sitio real se sirve con esos nombres.
     var dominiosPermitidos = [
-        'estrasol.com.mx', 'www.estrasol.com.mx', 'chat.estrasol.com.mx',
+        'puntoreactivo.com', 'www.puntoreactivo.com', 'chat.puntoreactivo.com',
         'localhost', '127.0.0.1'
     ];
     if (dominiosPermitidos.indexOf(window.location.hostname) === -1) {
