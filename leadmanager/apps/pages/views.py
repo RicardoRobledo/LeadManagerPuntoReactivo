@@ -47,8 +47,7 @@ class FormView(View):
 
 FRAME_ANCESTORS = (
     "frame-ancestors 'self' "
-    "https://estrasol.com.mx https://www.estrasol.com.mx "
-    "https://nextwave.mx https://www.nextwave.mx"
+    "https://puntoreactivo.com https://www.puntoreactivo.com"
 )
 
 
